@@ -1,0 +1,15 @@
+numpy 
+xarray
+matplotlib
+dask
+seaborn
+os
+pandas
+tqdm
+scipy
+random
+cartopy
+sklearn
+statsmodels
+itertools
+warnings
